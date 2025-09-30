@@ -1,0 +1,13 @@
+<customers>
+	<customer>
+		<customername>Krunal</customername>
+		<customeremail>a@a.com</customeremail>
+		<custid>1234</custid>
+	</customer>
+	<customer>
+		<customername>Krunal</customername>
+		<customeremail>a@a.com</customeremail>
+		<custid>1234</custid>
+	</customer>
+
+</customers>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Array Pop Example</title>
+    </head>
+    <body>
+        <h2>Pop()</h2>
+        <p>Pop() Removes the last element of an array</p>
+
+        <button onclick="myFunction()">Remove the item</button>
+        <p id="demo"></p>
+        <p id="demo2"></p>
+
+        <script>
+            var fruits=["Banana","Orange","Mango","Apple"];
+            document.getElementById("demo").innerHTML="<b>" + fruits + "</b>";
+
+            function myFunction(){
+                fruits.pop();
+                document.getElementById("demo2").innerHTML="<b>" + fruits + "</b>";
+            }
+        </script>
+    </body>
+</html>

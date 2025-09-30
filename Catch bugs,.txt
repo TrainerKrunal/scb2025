@@ -1,0 +1,63 @@
+Catch bugs, 
+document expected behaviour and improve the quality of our code and application.
+
+JUnit : standard Java Unit Testing Framework.
+Spring boot uses Junit5 - Jupiter as default spring-boot-starter-test dependency.
+
+Function-Method
+Class---->Services, Controllers
+Dependency Injection
+
+@Test : mark a test method
+@BeforeEach - the method marked with this annotation would be executed before each test case execution -- per-test setup
+@AfterEach --  would be executed after each test case execution -- cleanup
+
+@BeforeAll -- once per class
+@AfterAll
+
+@Disabled -- skip the method temporarily
+
+Assertions : to compare the test result
+Assertions.asserEquals(actual,expected)
+assertTrue:
+assertThrows
+
+
+Layered architecture
+	         injects      injects
+	Controller---->Service---------->Repository
+
+We need mocking framework.
+	Used to create test doubles(mocks) for our dependencies
+
+	isolation tool
+	Behaviour verification
+
+ Mockito + JUnit works together.
+
+
+@Mock : it creates fake object(a mock) of a class or interface.
+	it gives you dummy version of the dependency - not the real one.
+
+@InjectMocks : creates an instance of the class and automatically injects the Mockito into it.
+
+ @BeforeEach
+    public void setUp(){
+        MockitoAnnotations.initMocks(this);
+    }
+
+
+Mockito.initMocks(this) :- initializes fields annotated with Mockito annotations in the  test class.
+
+	@Mock, @InjectMocks
+
+	without this, those fields stay null --- NullPointerException
+
+
+ private  AutoCloseable closeable;
+
+		closeable object is used to handler the resources that must be closed.
+
+AutoCloseable : interface : close() : try-with-resources
+
+

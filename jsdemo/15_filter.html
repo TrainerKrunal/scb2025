@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Filter Method</title>
+    </head>
+    <body>
+        <p>Filter() method creates a new array with all elements that pass the test  </p>
+        <script>
+            const numbers=[10,20,30,40,50,60];
+            const newNumbers=numbers.filter(myFunction);
+
+            function myFunction(item){
+                return item > 30;
+            }
+            document.write("<b>"+newNumbers+"</b>");
+        </script>
+    </body>
+</html>

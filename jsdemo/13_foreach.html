@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ForEach Example</title>
+    </head>
+    <body>
+        <p id="demo"></p>
+
+        <script>
+            const newItems=[];
+
+            function squareNumbers(){
+                    const numbers=[10,20,30];
+                    numbers.forEach(function(item){
+                        newItems.push(item * item);
+                    })
+            }
+            squareNumbers();
+            document.getElementById("demo").innerHTML =  "<b>"+newItems+"</b>";
+        </script>
+    </body>
+</html>

@@ -1,0 +1,436 @@
+Containerization
+	Process of packaging an application and all of its dependencies, libraries and configuration files into a single, isolated unit -- called container.
+
+
+	This container can run on any host : windows, mac,linux.
+
+	Image
+
+	Container
+
+	Docker
+
+
+
+  Dev			QA			Production
+
+
+ app1
+
+   bank app        same setup required		 published package of bank app : jar, war
+   jdk						 jre
+   windows OS					windows os
+   64 bit HW					64 bit hw
+
+
+ Containers are having their own OS dependencies
+
+
+
+	Portability : 
+		Containers can run on any machine that has a containerization platform
+	Consistency:
+		Containers ensure that the application runs the same way everywhere, eliminating the "it works on my machine problem"
+	Isolation: 
+		Containers run on an isolated environment, which means they don't interfere with each other or host system.
+	Efficiency:
+		light-weight and easy to start, stop : because they share the HOST machine's kernel.
+
+
+
+
+Windows OS : Processes, System Libraries
+
+	Windows Server for Production environment : 5 lac rs to MS
+	Java bank application : JDK and JDK specific OS dependencies
+
+
+
+VM and Container
+
+ Container and Linux : VM
+
+	
+
+
+
+		Applications1 : VI Editor		Applications : Docker			Java/JDK						
+		Linux OS :full - dedicated OS		Linux OS : full : dedicated OS		Windows OS
+
+						Hypervisor
+						HOST OS : full dedicated OS
+
+	VM is a virtual environment that functions like a virtual computer with resources CPU,Network,HDD
+	it is created on Physical HOST
+	software called Hypervisor to allocate hardware resource to the VMs.
+
+	When we deploy VMs its virtualization of hardware
+
+
+	1 TB Storage
+
+        VM : 500 GB
+	VM1 : 200 GB
+
+
+Containers: Kubernetes == container orchestration software
+
+	2 containers
+		if your container utilization > 80 then start up third container
+		
+
+				Container1	Container2		Container3
+
+
+				Containerization Software : Docker
+				OS : Physical machine/host machine os
+				Hardware : Physical machine /host machine hardware
+
+	In container we do not have full OS :
+
+		light OS
+	container os shares kernel resources of host machine os
+	focus on single purpose application virutalization
+
+
+
+
+
+	
+Docker : container management software
+	
+	start container, stop container, kill container, create container
+
+	Written in GO
+	2013
+	Windows, Linux, Mac
+	
+	Docker Components
+		Docker client : cmd line tools used to start, stop ,pause container
+		Docker daemon  : heart of Docker. it receives the request from client and perform the task
+		Docker Host : which allows container OS to talk with the physical OS
+		Docker Registry : where all containers resides : we have DockerHub
+				 ACR : Azure Container Registry
+		Docker Images : Images are used to create container
+
+
+
+Docker Image:
+		blueprint for your container : What is Class in Java? : Windows Image in Docker
+		it is a light weight, stand alone executable package that needs everything to run an application
+		code, runtime, system tools, libraries, settings etc.
+		image is consist of multiple layers.
+		each layer it self is an image and the changes compared to the original one
+		
+
+Container:
+
+	an object of the image
+
+	you can run n number of containers
+	it is a running instance of container.
+	it is like in-memory version of the image.
+
+
+	Customer obj = new Customer("Krunal")
+
+
+
+
+
+
+		windows os + jdk + vs code + bank application : tag "week1assignment"
+		windows os + jdk + vs code + ecommerce app : tag "week2assignment"
+		windows os + jdk17 + IntelliJ + socialmedia app : tag "mysocial"
+		windows os + jdk22 + vs code
+
+	
+	
+
+
+docker info
+docker version
+
+docker images
+docker search ubuntu
+
+docker pull ubuntu:latest =  The tag is used to denote the version of the image.
+	if you don't give the tag, by default it will pull the latest image.
+
+
+
+docker run 
+
+	-i : interactive mode : so you can give input to the container
+	-t(TTY) : it gives you the access of shell prompt	
+	-d : detached : it runs the container in the background and print the container DD on the screen
+	--name : assigns a name to the container
+	imageid : the acutal id of your image
+
+
+	docker run -itd --name myubuntu  
+
+
+docker ps -a : lists down all running containers
+docker stop containername : stops the container
+docker start containername : starts the container
+
+docker exec : before executing commands make sure your continer is up and running
+	exec : execute command
+	-it : interactive, shell prompt
+	name of container
+	sh
+
+	docker exec -it myubuntu sh
+		apt update -y
+		apt install -y python3
+		exit
+
+	docker commit : 
+		the changes you made exist only in that specific container.
+		to save these changes as a new, reusable image we use docker commit.
+		docker commit myubuntu my-ubuntu-with--python
+	
+
+
+(1) pull the image    : ubuntu
+(2) create the container
+(3) start the container
+(4) we execute the container shell
+	we update the packages and install python3
+(5) based on the updated image we create the new image and tag it with our custom name
+(6) we created new container with the new image and check python version
+(7) we stop the old container
+(8) remove the old image
+
+
+
+
+environment variables:
+
+	used to pass configuration details to containers at run time
+	key-value pair.
+	no need to change the code on the container.
+
+	container : sql server db
+
+			server URL : dev environment
+			QA environment URL
+		   	Production environment URL
+
+	docker run myubuntu -e DEV=""
+	docker run myubuntu -e PROD=""
+
+docker log containername
+
+move files from host machine to container environment
+
+docker cp file container:path
+
+
+
+docker pull nginx
+docker container run
+
+
+docker container run -d -p 80:80 nginx
+
+	map port 80  of your host machine to port 80 in the container
+
+
+docker run --name db 
+		-e MYSQL_ROOT_PASSWORD=docker 
+		-e MYSQL_DATABASE=docker
+		-e MYSQL_USER=docker
+		-e MYSQL_PASSWORD=docker
+		-d MySQL:5.6
+
+
+	name of the containr is db
+	-d run the container in detached mode
+	MySQL 5.6
+
+
+Dockerfile:
+
+	a text file which contains all the information, commands, packages you need to build an image
+	Docker reads the file from top to bottom and execute these commands to create an image.
+	instructions to build an image.
+	The default file name is Dockerfile. we can give any other name with -f option.
+
+	
+			  build an image
+		DockerFile=======================>image===============> create container======> start container
+											        execute container
+
+
+FROM == indicates the base image
+ADD : Copy files from one location to another : include tar/url
+COPY : similar to add but does not include tat/url
+RUN : executes instructions in a new layer on top of the image 
+WORKDIR : defines the working directory for the rest of the instructions, it creates working directory if it does not exist.
+EXPOSE : it wil make container listens at particular port
+CMD : default arguments for container
+ENTRYPOINT = configures a container to run executable
+
+
+ 
+    FROM openjdk:17-jre-slim
+
+     
+    WORKDIR /app
+
+    
+    COPY HelloWorld.jar .
+
+    
+    ENTRYPOINT ["java", "-jar", "HelloWorld.jar"]
+
+
+docker build -t name of image . 
+
+   docker build : builds the new image using Dockerfile
+  -t imagename : tags the image with the name you give
+   . : location of dockerfile
+
+
+docker push krunaltrivedi2002/trainerdemo2025:tagname
+
+DockerHub is a container registry
+it consist of multiple repositories
+each repository can have multiple images with tags
+	DockerHub
+	ECR : Elastic Container Registry
+	ACR : Azure Container Registry
+	Red HAT Quay
+	Google Container Registry
+
+
+Docker Networking:
+
+	
+	This is how Docker containers can communicate with each other and outside world.
+	it can exchange data, share resources and interact with external networks.
+	We have various networking drivers.
+		bridge : default network driver
+		       : containers on the same host are "bridged" between using this network.
+		       : a container cannot access the container outside the host network.
+		       : containers on the same bridge can share the environment variables
+
+
+		
+		host   : containers share host network interface
+		overlay : establish networking tunnel across hosts.
+			: container from one host can communicate with container on another host.
+	                : containers from one overlay cannot communicate with container from another overlay.
+		ipvlan  : we can manage both IPv4 and IPv6 for containers
+		underlays : it exposes host interface to the VMs
+
+
+
+		you always need multiple containers as a part of a project
+
+		
+		container1 ---- UI
+
+		container2 ---- Database
+
+		container3--- services
+
+		container4-- your traffic will connect to some intranet website
+
+
+		By Default, docker creates a bridge network : links all containers running on the same Docker host.
+
+		
+Docker Storage
+
+	By default, all files created inside a container are stored on a writable container layer.
+	This means the data is lost when container is removed.
+	The data is not stored permanently.
+
+	If you want to store data permanently we have 2 mechanisms:
+	
+		Volumes :
+			 Containers can share data amongst 
+			migrate/backup container data from one host to another
+			Decouple host environment from containers
+
+		docker volume create
+			
+
+		Bind Mount
+
+			share files from the host machine to containers
+			
+		
+docker volume create my-app-data
+docker volume ls
+docker volume inspect my-app-data
+docker run -it --name my-app-container -v my-app-data:/app-data ubuntu sh
+echo "This data is persistent" > /app-data/permanent-file.txt
+cat /app-data/permanent-file.txt
+exit
+
+docker rm my-app-container
+
+docker run -it --name another-container -v my-app-data:/data-from-volume ubuntu bash
+ls /data-from-volume
+cat /data-from-volume/permanent-file.txt
+exit
+
+docker rm another-container
+
+docker volume rm my-app-data
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

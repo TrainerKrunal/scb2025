@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Find Example</title>
+    </head>
+    <body>
+        <h3> Find() method executes the function once for each element of the array.
+            if it finds the element where the function returns true, it returns the value of that element and stops the execution of the function.
+            and does not check the remaining values.
+        </h3>
+        <p id="demo"></p>
+        <script>
+            var array1=["HTML","CSS","JavaScript","ReactJS","NodeJS"];
+            console.log(array1.find(searchTechnology));
+
+            function searchTechnology(item){
+                if(item=="CSS"){
+                    alert("Found " + item);
+                }
+                else{
+                    alert("Item is not available")
+                }
+            }
+        </script>
+        
+    </body>
+</html>

@@ -1,0 +1,74 @@
+Numpy Basics and Concepts
+========================
+
+Introduction
+------------
+Numpy (Numerical Python) is a powerful library for numerical computing in Python. 
+It provides support for large, multi-dimensional arrays and matrices, along with a collection of mathematical functions to operate on these arrays efficiently.
+
+Key Concepts Covered in the Notebook
+------------------------------------
+1. **Importing Numpy**
+   - Use `import numpy as np` to import the library.
+
+2. **Arrays vs Lists**
+   - Python lists do not support element-wise operations directly. Numpy arrays allow mathematical operations on entire arrays at once.
+   - Example: Dividing two lists will cause an error, but dividing two numpy arrays works element-wise.
+
+3. **Creating Arrays**
+   - 1D array: `np.array([7,10,16,16,18,20])`
+   - 2D array: `np.array([[9,2,3],[3,9,3]])`
+   - 3D array: `np.array([[[9,2,3],[3,9,3],[8,2,5]], [[5,6,7],[2,6,7],[7,3,5]]])`
+
+4. **Array Attributes**
+   - `.ndim`: Number of dimensions
+   - `.shape`: Shape of the array (rows, columns)
+   - `.size`: Total number of elements
+   - `.dtype`: Data type of elements
+   - `.itemsize`: Size in bytes of each element
+
+5. **Array Creation Functions**
+   - `np.arange(start, stop, step)`: Creates arrays with regularly spaced values
+   - `np.linspace(start, stop, num)`: Creates arrays with evenly spaced values
+   - `np.random.rand(shape)`: Creates arrays with random values
+   - `np.full(shape, value)`: Creates arrays filled with a specific value
+   - `np.zeros(shape)`: Creates arrays filled with zeros
+   - `np.ones(shape)`: Creates arrays filled with ones
+   - `np.eye(N)`: Creates an identity matrix
+
+6. **Indexing and Slicing**
+   - Access elements using `[row, column]` notation
+   - Slicing: `array[:,1]` (all rows, column 1), `array[1,1:3]` (row 1, columns 1 and 2)
+
+7. **Reshaping and Flattening**
+   - `.reshape(new_shape)`: Changes the shape of an array (returns a new array)
+   - `.resize(new_shape)`: Changes the shape in-place
+   - `.ravel()`: Flattens the array to 1D
+
+8. **Arithmetic Operations**
+   - Element-wise addition, subtraction, multiplication, division, and power
+   - Operations with scalars: `array + 10`, `array * 5`, etc.
+
+9. **Boolean Indexing**
+   - Create masks to filter arrays: `score = arr > 25`, `arr[score]`
+
+10. **Aggregate Functions**
+    - `np.max()`, `np.min()`, `np.sum()`, `np.mean()`, `np.std()`, `np.median()`, etc.
+    - Axis-based aggregation: `np.sum(array, axis=0)` (column-wise), `np.sum(array, axis=1)` (row-wise)
+
+11. **Stacking Arrays**
+    - `np.hstack((a,b))`: Horizontal stacking
+    - `np.vstack((a,b))`: Vertical stacking
+
+12. **Universal Functions (ufuncs)**
+    - Mathematical functions applied element-wise: `np.sqrt()`, `np.sin()`, `np.cos()`, `np.tan()`, `np.exp()`, `np.log10()`, etc.
+
+13. **Error Handling**
+    - Some operations (e.g., division by zero, invalid indexing) will raise errors. Always check your code and use try/except if needed.
+
+Useful Resources
+----------------
+- Numpy Documentation: https://numpy.org/doc/
+- Numpy Universal Functions: https://docs.scipy.org/doc/numpy/reference/ufuncs.html
+
+This file summarizes the main concepts and code blocks from your Numpy notebook, providing a reference for teaching and learning.

@@ -1,0 +1,76 @@
+Artificial Intelligence
+
+	when machine mimics human intelligence
+
+		2 Types: Predictive AI -- Generative AI
+	
+	AI is an umbrella - Tree
+		
+		Machine Learning - Branch
+			Deep Learning -- Sub branch
+				Generative AI - Fruit
+
+
+	Machine Learning:
+
+			machines  - systems (software/hardware) learn from the data
+
+
+
+					Function(historical data){
+					//algorithms ---- steps --- series of lines, executed one after other
+					return future outcome
+				}
+
+
+	Deep learning:  
+			artificial neural networks : like humans have in the brain
+			analyse patterns in images, voices, behaviour in complex layer
+			images, synthetic voice
+				Object analysis
+				image tagging
+				OCR
+				Form Recognizer
+
+				CNN - convolutional neural network
+				RNN -- recurrent neural network
+
+	Generative AI : 	generate content
+					Text
+					Images
+					Voice
+					Code
+					Video
+
+
+			GPT-3, GPT-3.5 : Single Model
+
+			DALL-E : images
+			Code : Codex
+
+
+			GPT-4o : GPT-4 Omni : Multimodality
+
+			Open AI
+				Azure --> Azure OpenAI
+				AWS		
+				
+
+	NLP : natural language processing
+			Language Translation
+			Summarization
+			Key-phrase extraction
+			Sentiment Analysis
+
+
+	Responsible AI
+
+			Accountability
+			Transparency
+			Fair
+			Explainability
+			Security : Malfunction : Anomaly Detection
+			Privacy
+
+		
+

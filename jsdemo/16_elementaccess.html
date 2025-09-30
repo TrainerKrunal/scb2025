@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .myclass{
+                color:red;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <p id="myid">First Paragraph</p>
+        <hr/>
+        <p>Second Paragraph</p>
+        <p>Third Paragraph</p>
+        <hr/>
+        <p class="myclass">Fourth Paragraph</p>
+        <p class="myclass">Fifth Paragraph</p>
+        <hr/>
+        <p class="myclass">Sixth Paragraph</p>
+        <p class="myclass">Seventh Paragraph</p>
+        <hr/>
+        <p class="myclass">Eighth Paragraph</p>
+        <p class="myclass">Ninth Paragraph</p>
+        <script>
+            var element = document.getElementById("myid");
+            console.log(element);
+
+            var secondelement = document.getElementsByTagName("p");
+            console.log(secondelement);
+
+            var thirdelement = document.getElementsByClassName("myclass");
+            console.log(thirdelement);
+
+            //returns the very first matching element as per the query selector
+            var fourthelement = document.querySelector(".myclass")
+            console.log(fourthelement);
+
+            //retruns the all matching elements as per the selector
+            var fiveelement = document.querySelectorAll(".myclass");
+            console.log(fiveelement);
+        </script>
+    </body>
+</html>

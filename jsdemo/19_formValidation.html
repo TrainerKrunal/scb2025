@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form Validation</title>
+
+    </head>
+    <body>
+        <form>
+            <input type="text" id="txtFname" placeholder="Enter First Name" />
+            <input type="button" value="Submit" onclick="validateFname()" />
+        </form>
+        <script>
+            function validateFname(){
+                var name=document.getElementById("txtFname").value;
+                var pattern="^[A-Za-z]+$";
+                if(name.search(pattern)!= -1){
+                    alert("Valid Name :" + name);
+                }
+                else{
+                    alert("Invalid Name :" + name);
+                }
+            }
+        </script>
+    </body>
+</html>

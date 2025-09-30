@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Document Object Model</title>
+    </head>
+    <body>
+        <p onmouseover="addElement()" onmouseleave="deleteElement()">My Para</p>
+        <script>
+            function addElement(){
+                var element = document.querySelector("p");
+                var para = document.createElement("p");
+                para.textContent="JavaScript is fun";
+                element.appendChild(para);
+            }
+            function deleteElement(){
+                var element = document.querySelector("p");
+                var para = document.querySelector("p p");
+                element.removeChild(para);
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,77 @@
+JDBC : Java Database Connectivity
+
+		enables Java Applications to connect to any RDBMS like PostgreSQL, MySQL, MSSQL , Oracle, H2 etc.
+
+		With the help of JDBC, we can query an update our RDBMS.
+
+		Java SE SDK.
+
+
+
+
+	Java Application-----> JDBC API ------Drivers(Postgre JDBC Driver, Oracle JDBC Driver,MSSQL JDBC)--->Database
+
+
+ JDBC Driver :
+		Collection of Java classes that enables you to connect to database.
+		It is an abstract layer which implements lot of boilerplate code to connect to DBMS.
+		We need to download it and add to the project
+			---manual downloading
+			--- maven/gradle
+ Connection :
+		Built-in class which allows you to connect to the database.
+		It is part of JDBC API.
+		All communication with Database happens via connection.
+			INSERT, UPDATE, DELETE , SELECT : first you need to get connection object and open the connection.
+ Statement : It is used to execute the query.
+	PreparedStatement
+ ResultSets : When you perform select query against database you get back a ResultSet.
+	      You can traverse this ResultSet to read the result of the query.
+
+
+
+Statement : to execute query
+
+		it is used to execute non-parametrized query.
+		
+		select * from customers where 1 = 1 : non parameterized query = bad code
+
+		execute(): it is used to execute queries which return the result from multiple table - JOINs
+		executeUpdate(): insert, update and delete
+		executeQuery(): to execute SELECT query from a single table.
+		
+
+PreparedStatement : to execute parameterized query
+		    fast in performance as they are compiled.
+
+		parameterized query are the best practices to write any query
+
+		
+
+		select * from customers where id = ?
+
+		insert into customers values (?,?,?)
+
+
+		executeUpdate(): it is used to execute insert, update and delete.
+				returns an integer : the number of rows affected								1 row inserted
+				5 rows updated
+				2 rows deleted
+
+
+		executeQuery(): it is used to execute SELECT query.
+				it returns the object of ResultSet : select from a single table
+
+		execute(): it is used to execute queries that may return multiple results.
+			   SELECT query when retrieving from multiple tables : JOINs.
+
+ResultSet:
+
+	ResultSet maintains a cursor pointing to a row of a table.
+	Initially, the cursor is at the first row.
+	next(): used to move the cursor to the one row next from the current position.
+	previous(): used to move the cursor to the one row previous from the current position.
+	getInt(int columnIndex): used to return the data of specified column index of current row.
+	getInt(String columnname): used to return the data of specified column name of the current row
+		
+

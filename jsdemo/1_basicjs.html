@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .mybutton{
+                color:blue;
+                background-color: beige;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Summation using JS</h2>
+        <p id="result">Result would be displayed here...</p>
+        <button type="button" class="mybutton" onmouseover="Summation(10,20)" onmouseleave="ClearResult()">Click Here</button>
+        <script>
+            var paraText = "This is a paragraph";
+           
+            function Summation(number1, number2){
+                var addition = number1 + number2;
+                document.getElementById("result").innerText=addition;
+            }
+
+            function ClearResult(){
+                document.getElementById("result").innerText =paraText;
+            }
+
+        </script>
+    </body>
+</html>

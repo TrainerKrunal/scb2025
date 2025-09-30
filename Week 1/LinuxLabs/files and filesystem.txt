@@ -1,0 +1,83 @@
+date
+date +%A
+date "+%A %B"
+date -d tomorrow
+date -d tomorrow "+%A, %d %B %Y"
+
+
+ 
+
+
+(13)
+tar -cvf unixlab_backup.tar unixlab
+rm -r unixlab
+ls -l
+
+
+(14)
+cat /etc/mtab
+
+
+
+networking assignments
+Linux Essentials
+Hands on (Diagnostics and Monitoring)
+1. Show addresses assigned to all network interfaces.
+2. Show the current neighbour table in kernel.
+3. Show table routes
+4. Find the version of address
+5. Find
+
+7) Find total number of Tasks running / active / sleeping / stopped on the server
+	top
+	ps -eo stat | grep -v STAT | cut -c1 | sort | uniq -c
+
+
+8) Find which of the processes is consuming most of the resources
+	✅ Option 1: Using top
+		top
+		By default, top shows processes sorted by CPU usage.
+
+		Press M (uppercase) inside top to sort by Memory usage.
+
+		Press q to quit.
+
+	✅ Option 2: Using ps to find top CPU consumer
+ 
+		ps -eo pid,comm,%cpu,%mem --sort=-%cpu | head -n 10
+
+	✅ Option 3: Using ps to find top memory consumer
+		ps -eo pid,comm,%cpu,%mem --sort=-%mem | head -n 10
+
+9) Find the total Memory usage
+	free -h
+	vmstat -h
+	
+10) Find the queue available and the average load in each queue
+	uptime
+	vmstat 1 5
+
+11) How to find the paging statistics
+	vmstat 1 5
+
+12) Write a small scrip such that you get the memory usage after every 10 secs with a time stamp
+
+	while true; do vmstat -t; sleep 10; clear; done;
+	
+	✅ To Stop It:
+	Press Ctrl + C anytime.
+
+13) Create s small dashboard to get the memory usage after every 10 secs with a time stamp and all the established connections made
+
+	while true; do vmstat -t; netstat -a | grep 'ESTABLISHED'; sleep 10; clear; done
+
+
+14) Display a continuous device report at two second intervals.
+
+	iostat -d 2
+
+
+
+
+
+

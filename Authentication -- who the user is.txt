@@ -1,0 +1,58 @@
+Authentication -- who the user is? : UserName,Password
+Authorization -- what that user can do? : ROLE : Admin : Add, Update, Delete
+					       : Viewer : GET
+Principal : the current logged-in user.
+Granted Authority : give specific permission to the user.
+
+
+ spring-boot-starter-security
+
+  	when we add the dependency it will automatically secure all API endpoints.
+	generates password and print it in terminal
+	Default username is : user
+
+	to add our custom credentials(for demo ) : application.properties file
+
+
+ InMemoryUserDetailsManager : built-in class
+
+	we can secure our application using in-memory authentication.
+	we can hard-code a few test users inside our application.
+
+Filter Chain:
+
+	intercepts all incoming requests.
+	Every request passes through this filter chain.
+
+AuthenticationManager:
+
+	delegates authentication requests to the correct provider.
+
+AuthenticationProvider:
+
+         validates credentials : with a database or in-memory.
+
+UserDetailsService:
+	loads user details by username
+PasswordEncoder: encodes and verify password securely, using BCrypt.
+
+
+
+			entity ---> repository --> UserDetailsService ----> SecurityConfig
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	

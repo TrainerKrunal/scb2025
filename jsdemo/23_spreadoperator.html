@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <title>
+        My Spread Operator Demo
+    </title>
+    <body>
+        <h1>Welcome to My Spread Operator Demo</h1>
+        <script>
+            const numbers = [1, 2, 3];
+            const moreNumbers = [4, 5, 6];
+            const allNumbers = [...numbers, ...moreNumbers];
+            console.log("All numbers are:",allNumbers); // Spread operator example with  arrays
+
+            const customer = {
+                name: "John Doe",
+                age: 30,
+                location: "New York"
+            };
+            const newcustomer = { ...customer, country: "USA" };
+            console.log("New customer is:", newcustomer); // Spread operator example with objects
+        </script>
+    </body>
+</html>

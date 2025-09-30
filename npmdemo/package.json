@@ -1,0 +1,22 @@
+{
+  "name": "npmdemo",
+  "version": "1.0.0",
+  "description": "this is a demo of npm and nodejs",
+  "keywords": [
+    "Node",
+    "NPM",
+    "Angular",
+    "React"
+  ],
+  "license": "MIT",
+  "author": "Krunal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm start, npm test, npm build"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "jquery": "^3.4.1"
+  }
+}

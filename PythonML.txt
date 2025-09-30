@@ -1,0 +1,206 @@
+
+ Python
+
+	Java, JavaScript, SQL, C, C++
+
+		Slowest language in the world is : PYTHON
+
+	Python is the language which gives highest salary today
+
+	Python is general purpose language ---------- FrontEnd, BackEnd, Database, APIs, Animation, ML, AI, DataScience
+			Java -- Backend : BL, DAL
+			JavaScript -- frontend-UI development
+
+
+	Python is a dynamically typed language
+
+		String firstname="Krunal"
+		int age=30
+					
+
+	in all other languages variables have Data Types.
+
+	but in Python, variables do not have any data types.
+	values inject data types to the variables.
+
+
+		firstname = "10"
+		firstname.
+
+		at run-time the variable will know about its' data types
+		at run-time entire language stack will be available.
+
+	Python code is 3-5 times shorter than other languages.
+	Your application goes to market very fast.
+
+	System.out.println("Hello")
+	console.log("hello")
+	print("hello")
+
+
+	As per the profiling report : it is slow
+
+	but as human we cannot detect that slowness
+
+	 0.01 ms VS 0.001 ms
+	We can scale up our infrastructure, we can host our workloads in Cloud.
+
+
+	Google : SEO Algo
+	Netflix : it recommends the movie based on your previous search
+	NASA, NYSE : for mathematical calculation
+	SEGATE, SCANDISK : using Python for Hardware testing
+
+	Data Science, AI, ML
+
+	Various built-in modules
+
+		Date, Time, Calander, RE, CSV, JSON, PDF, Decimal
+
+	Built-in libraries : 2000 libraries
+
+	Pandas : Data Science
+	NumPy : mathematical calculation
+	Sci-kit learn : AI+ML
+	Flask : Web APIs
+	Django : Web Application 
+	SciPy : scientific calculation
+	Matplotlib : Graph, chart, plots
+	Seaborn : statistical graphics
+	TensorFlow : Robotics
+	
+	Python code is like English language code
+
+
+	Strings : 
+
+		strings are sequence of characters
+
+		each character in the string has an index, starting with 0
+
+		string also has reverse index, starting with -1
+
+		In Python, to create strings we have  3 approaches
+
+			' '
+			" "
+			""" """ OR ''' '''
+
+		firstname='Krunal'
+		firstname="Krunal"
+
+		when you want to create string with ' - that time we need ""
+
+		message= "Krunal's Python"
+
+		when you want to create multiline string,we use ''' ''' or """ """
+
+		company="Standard Chartered"
+
+
+	print(*values,sep=" ",end="/n")
+
+
+	String Indexing : we grab a character of the string from given index.
+
+			print(firstname[2])
+
+	String Slicing : we grab substring from the given string.
+
+		string[start:stop:step]
+
+		start: it always include start values
+		stop : it goes till stop values and take one character less than stop values.
+			it will never include stop values.
+		step : jump. Default step is always 1.
+
+
+
+we do not have {} to define conditional blocks, function block and class
+
+if...elif...else
+
+
+if condition:
+    logic1
+    logic2
+elif condition:
+    logic
+else
+   logic
+
+
+if a == 5:
+   print(a)
+elif a < 5:
+  print(5)
+else:
+  print("gameover")
+
+
+input() : to take input from the user.
+	: always returns a string
+
+int(input()): we take the input from the user and convert it to integer
+
+eval(input()): it will automatically evaluates the data type and expression
+
+while
+
+while condition:
+    logic
+
+x=1
+while x<10:
+   print(x)
+   x+=1
+
+
+for in Python === foreach
+
+for variable in collection:
+	logic
+
+for item in "Python":
+    print(item.upper())
+
+range(): used to generate sequence of numbers
+range(start,stop,step)
+	it always include start value
+	it takes one item less than stop value
+	step == jump
+
+
+range(0,11) - 0 to 10
+range(0,11,3) - 0 1 2 3 4 5 6 7 8 9 10
+
+
+Python Data Structure === Collection
+
+	name="Krunal"
+
+	names="Krunal","John"
+
+ We have 4 types of collection
+
+	(1) List:
+		mutable collection -- we can add,update and delete elements anytime
+		each item in the list is , separated
+		each item in the list has an index, starting with 0
+		[]
+		list()
+
+
+
+		
+
+
+
+
+
+
+
+		
+	
+
+	

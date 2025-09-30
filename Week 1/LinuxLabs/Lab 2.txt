@@ -1,0 +1,28 @@
+Lab 2
+
+#!/bin/bash
+
+# Title and Subtitle
+echo "========================================"
+echo "         📁 File Explorer Shell         "
+echo "        🧾 Listing Current Folder       "
+echo "========================================"
+echo ""
+
+# Display the current directory path
+echo "You are in: $(pwd)"
+echo ""
+
+# List the files and directories
+echo "Files and Folders:"
+ls -lh --color=auto
+
+:wq
+
+
+chmod +x list_files.sh
+
+sh list_files.sh
+
+
+

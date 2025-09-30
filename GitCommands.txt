@@ -1,0 +1,89 @@
+git init
+git config
+git status
+git add : this command send your files to staging area
+
+	git add .
+	git add FILENAME
+	git add -A
+
+git reset : take the files back in the working area from staging area
+	git reset
+	git reset FILENAME
+
+git -ls-files -s : lists files from the staging area
+
+
+git commit -m "Proper Message Goes here".
+
+git log : it shows the commit history with commit ID and the username with the time stamp and commit message.
+git log --oneline : shows commit details in a single line
+
+git diff
+
+git branch BRANCHNAME : used to create the new branch.
+git branch : shows the branches and the active branch.
+git checkout BRANCHNAME : make the branch active to work
+git merge BRANCHNAME : merge the branch with the master/main branch
+
+  git checkout -b BRANCHNAME : it creates and checkout the branch
+
+git branch -d BRANCHNAME : the command ensures that your branches are merged before deleting.
+git branch -D BRANCHNAME : it will delete the branch forcefully..even without merging.
+
+git show COMMITID : it gives you full details of the commit
+
+	commit ID is also known as HASH - 40 characters long
+	we have to pass HASH upto the unique numbers
+
+git reset --hard COMMITID : reset your head and index to the given commit id.
+
+		git reset --hard 88ec6
+
+
+
+
+Branch
+
+
+	We should never direct create new features on the master branch.
+	We should always  create feature branch : implement feature on it and then merge it to master branch.
+	Before deleting the feature branch we should always make sure that branch is merged.
+
+	We have two types of merge:
+			Fast-Forward merge
+			Three-way merge
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+

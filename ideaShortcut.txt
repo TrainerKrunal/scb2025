@@ -1,0 +1,20 @@
+soutv → System.out.println(variableName); (prints a variable value)
+
+soutp → System.out.println("paramName = " + paramName); (prints a method parameter)
+
+soutm → prints the current method name and parameters.
+
+
+Loops
+fori → classic indexed for loop
+
+forr → reverse indexed for loop
+
+iter → enhanced for over Iterable
+
+itar → enhanced for over array
+
+Conditions & Null checks
+ifn → if (var == null) { … }
+
+inn → if (var != null) { … }

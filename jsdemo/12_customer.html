@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Customer Page
+        </title>
+        <body>
+
+            <p id ="result"></p>
+            <button onclick="myData()">Show Data</button>
+            <script>
+                var customer={
+                    name:["Krunal","John"],
+                    age:38,
+                    gender:'male',
+                    hobbies:["training","checking assignments","punishing students"],
+                    bio:function(){
+                        return this.name[0] + " is a " + this.age + " year old " + this.gender + "." + this.hobbies[0];
+                    },
+                    greetings:function(){
+                        return "Hello " + this.name[1];
+                    }
+                }
+
+                function myData(){
+                        document.getElementById("result").innerHTML ="<b>"+customer.name[0] + "</b>"+"</br>"+
+                         customer.bio() + "</br>" + customer.greetings() + "</br>" +customer.hobbies[2];
+                    }
+                
+            </script>
+        </body>
+    </head>
+</html>

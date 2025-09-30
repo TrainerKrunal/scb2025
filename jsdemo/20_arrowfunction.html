@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+
+            function randomNumber(){
+                return Math.random();
+            }
+
+            function sum(a,b){
+                return a+b;
+            }
+
+            alert("Random Number: " + randomNumber());
+            alert("Sum: " + sum(5, 10));
+
+            //arrow function : variable name = () => logic
+            let randomNumber1 = () => Math.random();
+            alert(randomNumber1())
+
+            let sum1 = (a,b)=> a+b;
+            alert(sum1(10,20))
+
+            let array1=[1,2,3,4,5,6,7,8];
+
+            function evenNumbers(item){
+                return item%2==0;
+            }
+
+            console.log(array1.filter(evenNumbers));
+
+             
+            //arrow
+            console.log(array1.filter((item) => item%2==0));
+
+            var cricketers=[
+                {fname:"Sachin",lname:"Tendulkar"},
+                {fname:"MS",lname:"Dhoni"},
+                {fname:"Virat",lname:"Kohli"},
+                {fname:"Rahul",lname:"Dravid"}
+            ]
+
+            function changeToUperCase(item){
+                return item.fname.toUpperCase()+" "+ item.lname.toUpperCase();
+            }
+
+            console.log(cricketers)
+            console.log(cricketers.map(changeToUperCase))
+
+            console.log(cricketers.map((item)=>item.fname.toUpperCase()+" "+item.lname.toUpperCase()));
+        </script>
+    </body>
+</html>

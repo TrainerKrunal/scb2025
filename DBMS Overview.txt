@@ -1,0 +1,360 @@
+DBMS Overview
+
+	Database Management System : a software that allows you to crate, manage and manipulate database.
+	Microsoft Access, SQLite
+
+RDBMS : Relational - Database Management System
+	It is a type of DBMS that stores data in relation(table)
+	and we can establish relationships between tables.
+	MS SQL Server, MySQL, Oracle, PostgreSQL, H2DB
+
+Table or Relation:
+	A table is a collection of related data organized in row and columns.
+	table of Customer
+	table of Products
+	table of Clients
+	table of Employees
+
+Schema : overall structure or blueprint of a database. 
+	 it defines how data is organized including tables, fields, relationships and constraints.
+         schema of table : includes how data is organized within a table - column, data types etc
+
+Rows or Tuple or Record:
+
+	single, complete set of related data in a table.
+	each row represents one instance of the entity.
+
+Columns or Field or Attribute:
+
+ 	A column defines a specific type of data stored in a table.
+	Each column has a name and data type.
+
+	FirstName : characters
+	Age : integers
+
+Data type : type of the data : String, Integer, Boolean
+
+Data value : actual value stored in a cell of a table.
+
+Cell : intersection of a row and a column.
+	
+
+ER Model and ER Diagram
+
+	Entity-Relationship Model
+
+	table is known as an entity
+	ER model defines the relationship between these entities
+	
+	ER diagram is used to analyse to structure of the database.
+	ER diagram represents the ER model in the database.
+	It shows relationship between entities and their attributes
+
+  	An Entity-Relationship diagram is a visual representation of the data and relationships in the database.
+
+Key Components
+
+ Entity : A real-world object or concept (table) : student, course
+ Attribute: A property or detail of an entity : name,age, title, fees
+ Relationship : How entities are related
+
+Symbols:
+
+	Rectangle : Represents an entity
+	Ellipse : Represents an attribute
+	Diamond : Represents a relationship
+	Line : connects entities to relationships and attributes
+
+Cardinality:
+
+	defines relationship type between entities.
+	one-to-one : Each entity instance is related to one instance of another entity
+
+		Person					Passport
+		  name					passportno
+		  DOB					date of issue
+		  age					place of issue
+		  city					date of expiry
+		  
+	
+	one-to-many : One entity instance is related to many instance of another entity
+		   
+		Customer			Accounts
+		
+		name				 Saving Account
+						 Current Account
+
+	many-to-many : many instances of one entity are related to many instance of another entity
+
+		Student 			Course
+
+			one student can enrol for many courses
+			one course  can have many students
+
+
+Class : UML Diagram
+
+Database : ER Diagram
+
+
+Normalization: 
+Normalization is the process of organizing data in a database to reduce redundancy and improve data integrity.
+It involved dividing large tables into smaller, related tables and defining relationships between them.
+
+
+	tblCar
+
+	carmodelname
+ 	carprice
+	wheeldetails
+	wheelprice
+	enginedetail
+	enginrprice
+
+
+
+	tblCar			tblWheel		tblEngine
+
+       carmodelname             manufacturerename	manufacturername
+       makersname		specification		weight
+       price			price			capacity
+							price
+
+
+First Normal Form
+Second Normal Form
+Third Normal Form
+Fourth NF
+Fifth NF
+
+
+First NF :
+
+	A table is in 1NF if:
+			All columns contain only atomic - indivisible values.	
+			Each column contains values of a single type
+
+
+	 student_id		student_name		courses
+
+	 	1		Alice			Maths,Science
+		2		Krunal			History
+	
+	to convert above table in 1NF:
+
+	
+		 student_id		student_name		courses
+
+	 	1		Alice			Maths
+	        1               Alice			Science
+		2		Krunal			History
+
+
+Second Normal Form (2NF):
+
+	A table is said to be in 2NF, if
+
+	 (1) the table meets all the conditions of 1NF
+	 (2) Move redundant data to a separate table
+	 (2) create relationship between these tables using foreign keys
+
+
+	tblStudents
+
+		pk_student_id	student_name
+
+		1		Alice
+		2		Krunal
+
+	tblCourses
+
+		fk_student_id	course       pk_CourseId
+
+		 1		Maths		1
+		1		Science		2
+		2		History		3
+			         
+
+
+Primary Key : Unique, Not Null, integer, auto-increment
+ForeignKey : it refers the primary key of the FirstTable
+	   : it is created in the secondary table
+
+Third Normal Form (3NF):
+	A table is said to be in 3NF, if the table:
+		meets all the conditions of 1NF and 2NF
+		It does not contain attributes that are not fully dependent upon the primary key
+
+
+	student_id		name		course			instructor_name
+
+	1			Alice		Math			Prof A
+	2			Krunal		History			Prof B
+
+
+	tblStudent
+
+		student_id    name
+			1	Alice
+			2	Krunal
+
+	tblCourses
+
+		course_id	coursename	professorname
+
+		1		 Math		Prof A
+		2		 History	Prof B
+
+	tblEnrollment
+
+		fk_student_id	enrollment_id		fk_course_id
+	
+		1		1			1
+		2		2			1
+		2		3			2
+	
+	
+
+Index: Indexing:
+
+	Indexing is the process which speeds up the retrival of data from the table
+	in SQL server, index is a structure(object) that is associated with the table
+
+
+	Indexes are internal and not visible to users.
+
+	Clustered Index
+		they are unique index per table
+		uses Primary key to organize data that is within table
+		it ensures that the primary key is stored in increasing order which is also the order the table holds in memory
+		we do not create clustered index explicitly.
+		it will be declared when the table is created.
+
+
+
+	index_student				tblStudent
+
+	1					1		Krunal
+	2					2		Rohan
+	3					3 		Ankush
+
+	
+	Non-Clustered Index
+
+		we have sorted references for a specific field from the main table.
+		default order is ascending, holds pointers back to the original entries of the table.
+
+	index_student_name					tblStudent
+
+	Ankush		3					1	Krunal
+	Krunal		1					2	Rohan
+	Rohan		2					3	Ankush
+
+PostgreSQL
+
+	powerful, open-source, object-oriented RDBMS.
+
+
+
+DDL : Data Definition Language : used to define and modify the structure of database objects
+		CREATE Database, CREATE Tables,ALTER Table, DROP Table
+
+		ALTER table tablname ADD COLUMN columnname datatype
+		
+		ALTER TABLE tblcustomer ADD COLUMN age integer
+			
+	
+DML : Data Manipulation Language : used to manage data within tables.
+		INSERT, UPDATE, DELETE
+
+		INSERT INTO [TABLENAME] [COLUMNNAMES] VALUES [VALUE1,VALUE2]
+		INSERT INTO  tblcustomer (id,name,email) values (1,"Krunal","a@a.com")	
+		
+		UPDATE TABLENAME SET COLUMNAME1=VALUE1, COLUMNAME2=VALUE2 WHERE CONDITION
+		UPDATE	tblcustomer set name="rakesh" where id=2
+
+		DELETE FROM TABLENAME WHERE CONDITION
+		DELETE FROM tblcustomer where id=1
+
+DCL : Data Control Language
+	
+DQL : Data Query Language
+
+		SELECT statement:
+
+		select/fetch data from tables.
+		
+		SELECT * FROM tblcustomer
+		SELECT name,email FROM tblcustomer
+		SELECT name,email FROM tblcustomer where id=1
+ 
+
+SUBQueries == Nested Queries
+
+		queries inside query
+
+Text : char(4)
+decimal
+integer
+numeric
+timestamp
+time
+Boolean
+xml
+json
+bits
+create your custom data types
+character varying
+serial : INTEGER and AUTO-INCREMENT
+
+
+Primary Key : a combination of unique and not null. It uniquely identifies each row in a table
+Foreign Key : prevents actions that would destroy links between tables
+CHECK : ensures that the values in a column satisfied a specific condition
+NOT Null  ensures that a column cannot have a null value
+Unique : ensures that all values in a column are different
+
+
+
+Joins: Joins are used to retrieve data from multiple tables.
+
+ INNER JOIN :  returns records that have matching values in both tables.
+ LEFT OUTER JOIN : Return all records from the left table, matching records from the right table.
+ RIGHT OUTER JOIN : Return all records from the right table, matching records from the left table.
+ FULL OUTER JOIN : Returns all records when there is a match in either left or right table
+
+
+
+
+
+		
+
+	
+	
+
+	
+	
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	

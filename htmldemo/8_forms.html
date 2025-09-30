@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HTML Forms</title>
+    </head>
+    <body>
+        <form method="POST">
+            <table>
+                <tr>
+                    <td>FirstName:</td>
+                    <td>
+                        <input type="text" id="firstname" name="fname" placeholder="Enter your first name" 
+                        maxlength="10" required/>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td>
+                        <input type="password" id="password" name="pwd" placeholder="Enter your password" 
+                        required/>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                         <input type="radio" id="radiogender1" name="gender" value="M" checked> Male </input>
+                          <input type="radio" id="radiogender2" name="gender" value="F" > Female </input>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Technology You Know:</td>
+                    <td>
+                        <input type="checkbox" id="checkbox1" name="tech" value="Java">Java</input>
+                        <input type="checkbox" id="checkbox2" name="tech" value="React">React</input>
+                        <input type="checkbox" id="checkbox3" name="tech" value="Bootstrap">Bootstrap</input>
+                        <input type="checkbox" id="checkbox4" name="tech" value="SpringBoot">SpringBoot</input>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Address:</td>
+                    <td>
+                        <textarea id="address" name="add" rows="4" cols="50"> </textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Preffered Location:</td>
+                    <td>
+                        <select name="country" id="location">
+                            <option value="America">USA</option>
+                            <option value="SG">Singapore</option>
+                            <option value="ML">Malaysia</option>
+                            <option value="IND">India</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>
+                        <input type="submit" value="Save"/>
+                        <input type="reset" value="Reset"/>
+                    </td>
+                </tr>
+
+            </table>
+        </form>
+    </body>
+</html>

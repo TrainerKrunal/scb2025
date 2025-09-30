@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .mybuttonclass{
+                background-color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Push()</h2>
+        <p>Push() appends an item in the array - add at the end</p>
+        <button type="button" class="mybuttonclass" onclick="AddItem()">Add Item</button>
+        <p id="demo"></p>
+        <script>
+            var fruits=["Banana","Orange","Mango"];
+            document.getElementById("demo").innerHTML="<b>" + fruits + "</b>";
+
+            function AddItem(){
+                fruits.push("Pineapple");
+                document.getElementById("demo").innerHTML="<b>" + fruits + "</b>";
+            }
+        </script>
+    </body>
+</html>

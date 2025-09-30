@@ -1,0 +1,142 @@
+SOAP : Simple Object Access Protocol :  Web Service, WCF Services
+
+	Service Oriented Architecture : XML
+
+              Envelope
+		HEADER : Address, Binding, Contract
+                BODY : Message Body
+
+
+REST : Representational State Transfer : Just a pure state of data
+
+	GETTING DATA, POSTING DATA, PUTTING DATA, DELETING DATA
+
+	HTTP Verbs:
+
+	HTTP GET, HTTP POST, HTTP PUT, HTTP DELETE
+
+	Content Negotiation : JSON/XML
+
+
+
+	API Documentation :  URL, Parameters, GET-POST-PUT-DELETE
+						DELETE - ID, NAME, EMAIL
+
+
+	Swagger : It is used to create Documentation of RESTful Services
+
+	We can test is using POSTMAN
+
+
+Maven:
+
+	Maven is a build tool for Java projects.
+	build process becomes easy
+	provides quality project information - documentation - compilation/recompilation - distribution
+
+	just a package manager
+
+	npm : node package manager						
+		npm I bootstrap
+		npm I toastify
+		npm I axios
+		npm I ract-router-dom
+
+
+        Maven comes with 3 types of repository
+
+
+		Local Repository
+		Central Repository
+		Remote Repository
+
+
+ What is Spring Boot
+
+	an open source framework that makes your production grade, stand-alone Java Web Application development easy.
+	built in top of Spring Framework
+	Pivotal
+	Microservice architecture
+
+ 	pom.xml
+		<parent>
+		 <groupId> org.springframework.boot </groupid>
+		  <artifactId>spring-boot-starter-parent</artifactId>
+		</parent>
+
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
+		
+
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-devtools</artifactId>
+			<scope>runtime</scope>
+			<optional>true</optional>
+		</dependency>
+
+		spring-boot-starter-web : building web, restful service using Spring MVC. Tomcat server built in
+		spring-boot-starter-test : unit test cases using Junit and mockito
+		spring-boot-starter-jdbc
+		spring-boot-starter-jpa
+		spring-boot-starter-actuator : helps you to monitor and manage application.
+
+
+
+	Spring Boot Annotations
+		
+
+	@SpringBootApplication : enables auto configuration and component scanning
+	
+
+
+	@RestController : makes your java class capable of handling REST requests (returning JSON or XML)
+	@RequestMapping : maps HTTP request with a path to controller method
+	@GetMapping
+	@PostMapping
+	@PutMapping
+	@DeleteMapping
+	@PathVariable
+
+
+CascadingType.All = PERSIST, MERGE, REMOVE, REFRESH, DETACH
+
+		whatever you are doing with parent table, do same with child 
+
+		if you are saving it in parent then save new entry in child
+		if you are deleting it from parent, first delete from child
+
+
+JPQL : Object oriented query language defined by JPA
+
+	we query entities and their fields (Java Classes) --- not tables/columns
+
+	If we have an entity called Customer with fields name, email
+
+			select c from customer where c.email = :email
+
+
+
+Rama Vishwatej 
+Gayathri Loke
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	

@@ -1,0 +1,79 @@
+DI : We want to create an object of the class but loosely coupled object.
+	
+    (1) The object should be created dynamically : that means no "new" keyword
+    (2) Single object reference should be available through out the application : Singleton Design Pattern
+
+
+ in SOA, we have various clients consuming the same service methods.
+	 but the method implementation might be different for them.
+
+
+
+
+ 		client A
+
+								ICustomerService : add(a,b):int
+		client B						CustomerServiceA : retrun a+b											CustomerServiceB > return (a+b)*2
+
+
+JPA : Java Persistence API -> a standard for object-relational mapping.
+
+		POJO : Plain Old Java Objects
+
+		object - relational mapping.
+
+		With JDBC : Insert, Update, Delete, Select, PreparedStatement, Connection, executeQuery
+
+		With JPA : we can interact with database using repositories instead of writing manual SQL Query.
+
+			 : CRUD operations becomes very easy
+
+
+		@Entity : Marks a class as a database entity : database table
+		@Id --> Primary Key
+		@GeneratedValue ---> Auto increment ID
+		@Repository --> Data Access Layer
+		@Service
+		@RestController
+		@Autowired
+
+
+
+		Entity ----> Repository --> Service ----> Controller
+
+
+spring.jpa.hibernate.ddl-auto=
+
+none : this is the default option. it will not change the schema.
+create : drops existing table and create new ones at start up.
+       : tables remain in DB until you manually drop them.
+create-drop: Drops existing tables and create fresh table on every start up
+	   :  useful for texting/demos but not in production
+update:  updates the schema automatically without dropping the data : adds new columns
+
+validate : checks if entity classes match the database schema.
+
+
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+ MS SQL Server : AUTO_INCREMENT, VARCHAR(20)
+ PostgreSQL : SERIAL, Character Varying(20)
+
+
+org.hibernate.dialect.MySQLDialect
+org.hibernate.dialect.PostgreSQLDialect
+org.hibernate.dialect.SQLServerDialect
+org.hibernate.dialect.OracleDialect
+
+
+@ControllerAdvice
+		It is used for global handling of exceptions and to provide common logic to multiple controllers.
+		it is an adviser to controller.
+		it sits outside controllers but can apply to all of them.
+
+
+@ExceptionHandler(ResponseStatusException.class)
+
+
+
+		

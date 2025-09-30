@@ -1,0 +1,170 @@
+Matplotlib
+
+ static, animated and interactive visualization in Python
+
+pyplot
+
+
+Figures and Axes : Organizes plots into figures -- multiple axes
+Plot Types : bar charts,  histograms, scatter plots
+	titles, axis labels, legends, colors, line styles
+
+Styles : to change visual style : ggplot
+
+
+Data Science
+
+	Computer Science/IT + Math and Statistics == Machine Learning
+	Computer Science/IT + Domains/Business Knowledge = Software Development
+	Math and Statistics + Domains/Business Knowledge = Traditional Research
+
+	Machine Learning + Software Development + Traditional Research = Data Science
+
+		To collect organizational data + analyse data and get meaningful insights
+
+
+	Data Science Process
+
+		Acquire + Prepare + Analyze + Report + Act
+
+		Acquire == Identify the Data sets + Retrieve data + Query Data
+
+		Prepare == Explore
+			   Pre-processing
+		
+		Real world data is messy. Inconsistent values, Duplicate Records, Missing values, Invalid data
+
+		Analyze = 
+							    Supervised ML + Unsupervised ML
+			Input Data + Analysis Technique ---> Model ---> Model Output
+
+		Report == Communicate Result --> Python, Signal R
+
+		Apply Result == ACT
+
+		Python = Acquiring == Request, SQLite, File I/0 , CSV, JSON, PDF, Flask
+			 pandas, matplotlib === > Preparing data set
+			 scikit-learn, numpy === > Model building
+			 Bokeh, SciPy == Visualize
+
+
+
+NumPy : Numerical Python : for numerical computing in Python.
+
+	arrays, matrices and numerical function to operate on these arrays.
+
+	
+	List vs Array
+
+	Python lists do not support element-wise operation directly. list1*2
+	in NumPy arrays we have mathematical operations on entire arrays at once.
+
+	list1/list2 : Not Possible
+
+	array1/array2 : Possible
+
+	1d Array : np.array([7,10,16,16,18,20])
+	2d Array : np.array([[1,2,3],[4,5,6]])
+	3d Array : np.array([[[9,2,3],[3,9,3],[8,2,5]],[[5,6,7],[2,6,7],[7,3,5]])
+
+	.ndim = number of dimensions
+	.shape = shape of the array (rows,columns)
+	.size = total number of elements
+	.dtype = data type of elements
+	.itemsize = size in bytes for each elements
+
+
+	np.arange(start,stop,step) : creates the array for the given range
+	np.linspace(Start,stop,num) : creates the array with evenly spaced values
+	np.random.rand(shape) : creates array with random values
+	np.full(shape,value ) : creates array filled with a specific value
+	np.zeros(shape) : creates arrays filled with zeros
+	np.ones(shape) : creates array filled with ones
+	np.eye(N) : creates an identity matrix
+
+		array[row,column]
+	array[:,1]: all rows, column 1
+	array[1,1:3] : row 1, column 1 and column 2
+
+
+	reshape(new_shape) : changes the shape of an array
+	resize(new_shape) : changes the shape in-place
+	ravel(): flattens the array to 1-D
+
+	Arithmetic Operations
+	Aggregate Functions : np.max(), np.min(), np.sum(), np.mean(), np.std()
+	Stacking Arrays : np.hstack : horizontal stacking, 
+			  np.vstack : Vertical Stacking
+	Universal Functions:
+		np.sqrt()
+		np.sin()
+		np.cos()
+		np.tan()
+		np.exp()
+		np.log10()
+	
+
+Pandas
+
+	data manipulation and data analysis library
+
+Series
+	one-dimensional labelled array
+	integers, strings, floats, python objects
+	each elements in a Series has a unique number : index
+	When you have single column data, we use Series
+
+	pd.series(data,index)
+		data can be list, NumPy array, dictionary	
+		index provides labels for each data point
+
+Data Frames
+	A DataFrame in Padas is a two-dimensional labelled data structure with columns
+	SQL Table
+	Spread Sheets
+	dictionary
+	Data Frames are used for data manipulation
+
+	pd.DataFrame(data,index, columns)
+	index = row labels
+	coloumns = column labels
+	CSV/Excel File : pd.read_csv(), pd.read_excel()
+
+
+	df.head(n) : shows first n rows
+	df.tail(n) : shows las n rows
+	
+
+def Add(a,b):
+  return a*b
+
+lambda list of args: expression
+
+lambda a,b:a*b
+
+	np.nan() : represents the missing values
+	df.dropna(): removes rows with missing values
+	df.dropna(axis = 1) : removes column with missing values
+	df.fillna(value) : fills missing values with specific values
+	df["A"].fillna(df['A'].mean(), inplace=True)
+	
+
+
+
+
+	
+
+	
+	
+	
+
+		
+
+
+	
+
+	
+
+			
+
+			

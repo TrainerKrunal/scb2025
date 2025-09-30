@@ -1,0 +1,135 @@
+Automating Testing
+
+	We are not going to test manually
+
+	we use tools which performs the testing : step by step, automatically
+
+	Selenium : Automation tool
+
+		Open Source, supports almost all browsers, mobile devices , execute multiple tests in parallel
+
+
+	Selenium Grid:
+
+		Run your tests against different browsers, OS and machines at the same time
+
+
+	Hub and Node
+
+						Hub
+
+
+
+			Node 1		Node 2		Node 3 		Node 4
+
+			Android		Windows Edge	Windows Chrome		Mac - Safari
+
+
+	Locators : are commands in selenium.
+		They are used to find the elements on the web page.
+
+		Locators.id
+		Locators.name
+		Locators.classname
+
+
+			findElement(By.id(""))
+
+
+			sendKeys() : is the method used to get the text from the text elements
+				txtbox1.sendkeys("")
+				txtbox1.clear()
+			click()
+
+				radio1.click()
+				btn1.click()
+
+
+So No duplication of code : I am using one text box : I need to write 2 test cases. One for pass, one for fail.
+
+
+Less time
+
+easy for code maintenance
+
+
+Data Driven Test Framework
+
+	all test data is generated from some external files. : excel, csv, xml or database table
+	
+	To read and write an excel file : POI : create excel file and read excel
+
+
+	to access the page elements : POM
+	to access the test data : Data Driven Test Framework
+
+	
+
+
+	Selenium : automatic testing : it open the browser window, maximize the window
+	to access the page elements : POM
+	to set, to compare the test results : we get test data from Files or Tables using Data Driven Test Framework
+
+
+	TestNG : Test Next Generation : Automating Testing Framework
+
+		it is based on JUnit which is annotation based.
+
+		using TestNG we can generate proper report, easily understand how many test cases are passed and failed and skipped.
+	
+
+	Default Selenium tests do not generate a proper format for the test result.
+	it is difficult and needs manual report generation with Selenium to exchange the test result with collegues
+	TestNG: we can generate test results and reports
+
+	@Test --- test method
+	@BeforeTest -- run before any test method belonging to the classes inside the tag is run
+	@AfterTest -- The annotated method will be run after all the test methods
+	@BeforeMethod --- will be run before each test method
+	@AfterMethod -- will be run after each test method
+	@BeforeClass -- will run before the first test method in the current class
+	@AfterClass - will be run after all the test methods in the current class
+
+ Keyword Driven Framework
+
+	functional testing
+	predefined keywords to perform actions
+
+	excel Sheets : keywords and test data
+	Object repository : POM : it will get locators : By textboxId, By button : data in key:value
+	Function Library : actions to perform
+	Test Data sheet : data values to inject in POM objects and perform actions from Function library
+	Test Script :scripts to interact with the application under test using library function
+	Driver Script : execution engine. 
+			to communicate with multiple scripts
+			collect data from environment variables
+			invoke functions
+			reads an excel file
+
+
+	Complicated and require high degree of technical expertise.
+	needs to take care of redundant keyword
+	good amount of planning and strategy
+	frequently maintain the keywords and its implementation
+
+	develop tests without programming knowledge.
+
+
+			
+
+	
+
+	
+
+
+
+
+
+
+
+
+			
+
+
+
+		

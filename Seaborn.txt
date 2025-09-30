@@ -1,0 +1,28 @@
+Seaborn
+
+	data visualization library for Python.
+	based on Matplotlib
+	it provides high-level interface for drawing attractive and informative statistical graphics.
+
+
+	Built-in dataset : sample dataset for practice
+	
+	Statistical plots:  barplot(), countplot(), boxplot(),violinplot(), stripplot()
+	swarmplot()
+	
+	Themes and styles
+
+	Grouping and Aggregation : hue parameter
+
+
+#pair plot : show pairwise relationship in a dataset across all numeric columns
+sns.pairplot(tips)
+#sns.pairplot(tips,hue="sex")
+#sns.pairplot(tips,hue="sex",palette="coolwarm")
+#sns.rugplot(tips['total_bill'])
+#sns.barplot(x='sex',y='total_bill',data=tips)
+#sns.countplot(x="day",data=tips)
+#sns.boxplot(x="day",y="tip",data=tips,hue="smoker")
+#sns.violinplot(x="day",y="tip",data=tips)
+#sns.stripplot(x="day",y="total_bill",data=tips,jitter=True)
+#sns.swarmplot(x="day",y="total_bill",data=tips) # strip plot+scatter plot+violin plot

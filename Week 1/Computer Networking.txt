@@ -1,0 +1,470 @@
+Computer Networking
+
+	IP Address : unique address to identify device on internet : location of the device
+		IPv4
+		IPv6
+
+	IP address is consist of two parts	: network address and host address
+
+		IPv4	
+	 network        host address
+			192.168.2.33
+
+		Network : 193.234.0.0/16 : SCB Chennai : Denali class : 65536 IPs
+				193.234.0.1
+				193.34.0.2
+				193.34.0.255
+				193.34.1.0
+				193.34.1.255
+	
+		5 classes: Class A, Class B, Class C, Class D, Class E
+
+			class A : the first octet represent network address
+				: rest three octet represents host address
+
+				193.0.0.0/24
+
+		class B : the first two octet represent network : rest two octet identify host address
+
+		class C: first three octet identify the network : remaining octet represent host
+
+		class D: it is used for multicast address: one IP is used to send information to multiple receivers
+
+				32 bits
+		class E : reserved for experimental purpose
+			 240.0.0.0 to 255.255.255.255
+
+	IPv6 : 128-bit hexadecimal numbers
+			each number is having 8 separate section
+			0 to FFFF
+
+		FEDC : B98C : 0000 : 04FD : FEDC : 098C : 0000 : 34FD
+
+
+		FEDC : B98C : 0 : 4FD : FEDC : 98C : 0: 34FD
+
+		FEDC : B98C : 0000 : 0000 : FEDC : 098C : 0000 : 34FD
+
+
+		FEDC : B98C :: FEDC : 098C : 0000 : 34FD
+
+
+	Public IP Address : used to connect to internet
+	Private IP Address : used to connect to devices witin network
+
+	Dynamic IP : IP address would be generated randomly when it's connected to network : DHCP Server
+		   : it is not permanent
+		   : you restart the device, you lost the old IP and get the new IP
+	Static IP :
+
+		: assigned manually to the device
+		: Fixed
+
+	classful Addressing : IP belongs to class A to E
+	classless Addressing : IPs are not divided into A to E classes, but it used Network Address
+
+
+	CIDR : Classless Inter Domain Routing
+
+
+	Subnet:
+
+
+			Network
+			   Subnetwork1
+			   Subnetwork2
+
+
+
+	Nodes:
+
+		modems
+		switches
+		routers
+		printers
+		computers : servers
+
+
+	Routing:
+
+		redirects the traffics between different networks or subnets
+		routes the packets from source to destination
+		it connects two or more subnets-IP address
+
+		Traffic Manager
+	 	Application Gateway
+		Load Balancer
+
+	switching:
+			
+		When your packet information is forwarded from one port to another port : it is known as switching
+
+	jumpbox : NVAs : Network Virtual Appliances
+
+		Circuit Switching:
+
+			physical dedicated path between source and destination
+				Leadership
+				Backup
+			Express Route
+
+		Dedicated path
+		dedicated bandwidth
+		continuous communication
+		reserved resource
+		security
+
+	Message Switching:
+
+		Your message is transferred as complete unit
+
+
+
+
+	source				node1 			node2		destination
+
+	hello				 		       		hello
+
+					 
+
+	Packet Switching
+		A message is broken down into smaller chunks of messages : known as packets
+
+		packetization
+		header information
+		store and forward
+
+	Ports:
+
+		A port is allowed the user to access multiple application  by identifying connection between network devices
+
+
+	
+
+				www.sc.com/db/or
+
+		DB Server 
+
+			MS SQL Server : 1433
+			Oracle : 786
+		
+
+		Frontendserver
+
+			192.268.1.0 : 3000  : React
+
+			192.268.1.0: 4200 : Angular
+
+
+			192.268.1.0 :9090 : SpringBoot app
+
+
+	Computer Network Model:
+
+
+			Each network is composed of multiple layers.
+			each layer is responsible to perform certain task.
+			each layer is associated with protocol : protocol defines rules
+
+
+					http : internet service without security certificate
+					https : secure http with certificate
+					rdp : remote desktop
+					net.tcp : intranet hosted sites
+					smtp : e-mail
+
+	OSI Model
+
+		Open System Interconnection model
+		it defines how communication system interact
+
+
+
+		each network is consists of 7 layers : APSTNDP
+
+	
+	Application Layer : provides network services : chrome,firefox,email,file transfer services,
+	Presentation layer : data translation and representation, encryption - decryption	
+	Session Layer : establish session-connection between applications : 20 minutes
+	Transport Layer : responsible for reliable transmission of data : segmentation, sequencing
+	Network Layer : routing data packets between network
+	Data Link Layer : establishes connection between network devices : link between network devices
+			: LAN : Ethernet, Hotspot
+	Physical Layer : responsible for transmitting data over physical media
+			 cables or wirless signals
+			 data is converted to electrical or optical signals
+
+
+	
+	VPN : Virtual private network
+
+		VPN is a private network which uses internet instead of leased lines.
+
+	NAT : Network Address Translator
+
+		it maps IP and port of one device to another  device
+
+		it maps one IP and port of the device to another IP and port of same device
+
+
+
+	TCP/IP : Transmission Control Protocol/Internet Protocol
+
+		it is group of communication protocols used to connect devices on the internet
+		
+	TCP : it allows creation of channels across network
+	    : it divides your message into smaller chunk of packets
+	    : it ensures reliable transmission of data
+	IP :
+		exact network address and host address
+		identify the device location and identify
+
+	Proxy Server:
+
+		
+		accepts the request from the client and forward id to the destination machines.
+		it has its own IP address
+
+	
+		client     proxy server/jumpbox  		server
+
+			   PublicIP and PrivateIP
+
+
+	Forward Proxy Server : takes the request from client and forward it to the server
+
+
+	Reverse Proxy Server:
+
+		Load Balancers : Proxy Servers : Reverse Proxy Servers
+
+		CDN
+
+		Application Gateways
+
+	Firewall :
+
+		Network Security Device.
+	    	primary purpose is to monitor and control incoming and outgoing traffic based on predetermined rule.
+
+	DNS : Domain Name System : label for your IP address
+		
+
+		www.sc.com :--- IP address
+		
+
+
+	DNS Servers : acts as a directory
+
+		Label :::: IP Address
+
+		Label ::: IP Address
+
+	CDN : Content Delivery Network
+
+
+		it is a network of servers which are geographically dispersed.
+
+
+						US
+
+
+
+	ASIA	EU	Australia	SAftica
+
+	CDN Servers are known as edge-servers
+
+	
+
+	HTTP
+		Hyper Text Transfer Protocol
+		www
+		http://www.sc.com
+		it is based on client-server architecture
+		request message and response message
+	HTTPs : Secure HTTP
+	
+	URL : Uniform Resource Locator
+	
+		https://jsonplaceholder.typicode.com/posts
+		
+		mthod : host: port/path
+
+		get : jsonplaceolder.typicode.com:1234/posts
+
+		GET: to retrieve data
+		POST : to submit the data
+		PUT : to update the data
+		DELETE : to delete the data
+
+	UDP : User Datagram Packet
+
+		it is connectionless transport protocol in TCP-IP suite.
+		it does not provide guaranteed delivery of msg or error checking
+		it is heavily used in broadcasting
+		
+		used for live broadcast, online gaming etc
+
+	FTP : File Transfer Protocol
+
+		used for transferring the files between client and server
+
+	SSH : Secure Shell or Secure Socket Shell
+
+		SSH is a cryptographic network protocol
+
+		it is very secure to access and manage remote system
+		
+		SSH comes with keys:
+			Public Key : Everyone can see it, no need to protect t
+
+			Private Key : stays in computer, must be protected
+
+
+						SSH Server
+	SSH Client: Krunal (Public Key)     : Decrypt the message(Private key)
+
+							private
+	public key					public
+
+
+	SMTP : Simple Mail Transfer Protocol
+
+		
+
+	 JAVA								SMTP Server of Gmail
+
+	 SMTPClient obj = new SMTPClient()
+	 obj.servername("smtpservername of gmail")
+	 obj.port("smtpport of gmail")
+
+MTP Server: smtp.gmail.com  
+by default it also works on port : 25
+SMTP Port: 587 (TLS)  
+               465 (SSL)  
+Authentication: Required  
+Encryption: TLS or SSL  
+Username: your Gmail address (e.g., yourname@gmail.com)  
+Password: your Gmail app password (NOT your regular password)
+
+
+SNMP: Simple Network Management Protocol
+
+	used to manage and monitor network devices and systems.
+	
+	SNMP Agents:
+
+		collect and store information about the devices and respond to SNMP manager request
+
+	SNMP Managers:
+		systems or applications which controls SNMP devices
+
+	Management Information Base (MIB):
+
+		database which organized information collected by SNMP agents
+
+	Trap Notification:
+
+		SNMP agents send trap notification to SNMP Servers : errors, device failures
+
+	SNMP : get information about the devices status, network status
+	     :  set/update the settings of network and devices
+
+	
+
+	
+		
+
+		
+		
+		
+
+			
+	
+
+	
+
+
+
+
+
+		
+
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+
+			
+
+
+	
+
+
+			
+
+
+		
+
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+
+
+
+		
+
+
+	
+
+		
+
+		
+	Subnets
+	Nodes
+	Routers
+	Switches
+	Ports
+	Network Cable Types
+	Bridges
+
+	

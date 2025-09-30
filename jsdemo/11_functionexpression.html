@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Function Expressions</title>
+    </head>
+    <body>
+        <h2>Function Expressions</h2>
+        <p>A function expression can be stored in a variable</p>
+
+        <button onclick="myFunction()">Click me</button>
+        <p id="demo"></p>
+        <button onclick="myFunction1()">Click me</button>
+        <p id="demo2"></p>
+
+        <script>
+            //anonymous expression
+            var x = function(a, b) {
+                return a * b
+            };
+
+            function myFunction() {
+                document.getElementById("demo").innerHTML = x(4, 3);
+            }
+
+            //named expression
+             var y = function subtract(a, b) {
+                return a - b
+            };
+
+             function myFunction1() {
+                document.getElementById("demo2").innerHTML = y(4, 3);
+            }
+
+
+        </script>
+    </body>
+</html>

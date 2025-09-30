@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Unshift()</h2>
+        <p>Unshift() removes the first element of an array</p>
+
+        <button onclick="myFunction()">Add the first item</button>
+        <p id="demo"></p>
+        <p id="demo2"></p>
+
+        <script>
+            var fruits=["Banana","Orange","Mango","Apple"];
+            document.getElementById("demo").innerHTML="<b>" + fruits + "</b>";
+
+            function myFunction(){
+                fruits.unshift("Pineapple");
+                document.getElementById("demo2").innerHTML="<b>" + fruits + "</b>";
+            }
+        </script>
+    </body>
+</html>

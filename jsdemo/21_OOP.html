@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>OOP Concepts</title>
+    </head>
+    <body>
+        <input type="button" value="Create Object" onclick="createObject()" />
+
+        <script>
+            class Employee{
+                constructor(fname=null,lname=null){
+                    this.firstName=fname;
+                    this.lastName=lname;
+                }
+
+                   
+
+                getFname(){
+                    if(this.firstName == null){
+                        console.log("First Name of employee is missing")
+                    }
+                    else{
+                        console.log("First Name of employee is: " + this.firstName);
+                    }
+                }
+
+                getLname(){
+                    if(this.lastName == null){
+                        console.log("Last Name of employee is missing")
+                    }
+                    else{
+                        console.log("Last Name of employee is: " + this.lastName);
+                    }
+                }
+            }
+
+            function createObject(){
+                var obj1 = new Employee();
+                obj1.getFname();
+                obj1.getLname();
+
+                var obj2 = new Employee("John", "Doe");
+                obj2.getFname();
+                obj2.getLname();
+
+                var obj3 = new Employee("Alice", "Smith");
+                obj3.getFname();
+                obj3.getLname();
+            }
+
+          
+        </script>
+    </body>
+</html>
